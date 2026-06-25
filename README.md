@@ -1,55 +1,33 @@
-# Hi, I'm Tyrell 👋
- 
-I build **privacy-first apps, multiplayer games, finance tools, and homelab projects** — mostly in Swift, TypeScript, and Python, with a bias toward clean architecture and things that actually ship.
- 
-A lot of my strongest work lives in private repos while it heads toward release. The projects below are the ones I'm happiest to show; each links to a public repo or a showcase where one exists.
- 
----
- 
-## Featured projects
- 
-### 🎲 Banked
-Cross-platform multiplayer dice game with an **event-sourced engine** — immutable game records, replay-driven state, snapshots, and host-authoritative multiplayer over Cloudflare Durable Objects. Local and online play, bots, undo/redo, host handoff, and an iOS build via Capacitor.
-`Swift · TypeScript · Cloudflare Durable Objects · Capacitor`
-<!-- TODO: link public showcase repo or live-play URL once published -->
-*Showcase coming soon.*
- 
-### 🧩 pict.
-A native iOS puzzle game built on a **platform-independent engine** with unique-solution generation, hundreds of tests, SwiftData, Supabase auth, cross-device sync, leaderboards, and anti-cheat validation.
-`SwiftUI · SwiftData · Supabase`
+# Hey, I'm Tyrell
 
-(https://apps.apple.com/us/app/pict/id6771848273)
- 
-### 📥 Screenshot Inbox
-Turns a pile of screenshots into an actionable inbox using **on-device OCR** and classification — suggests Calendar/Maps/Reminders actions and cleanup, with all processing local to the device.
-`SwiftUI · Vision (OCR) · on-device, privacy-first`
-<!-- TODO: link showcase repo after on-device verification -->
-*Showcase coming soon.*
- 
-### 🌦️ UniFi Network Weather Map
-Visualizes UniFi network traffic **as weather** — an immediately readable way to see what's happening on your network. Ships with mock data, Docker deployment, multiple UniFi adapters, and playback.
-`TypeScript · Docker · UniFi · MIT`
-**→ [View repo](https://github.com/HouseofTyrell/UniFiLanCast)**
- 
-### 🎬 Kometa Preview Studio
-Safely preview Plex overlays using **Kometa's actual rendering** — pixel-identical previews without touching your real Plex artwork. Built for homelabbers who want to iterate on overlays without risk.
-`Python · Docker · Plex · Kometa`
-**→ [View repo](https://github.com/HouseofTyrell/kometa-preview-studio)**
- 
-### 📈 Idle Hedge Fund
-A finance-themed idle game on a **deterministic Swift engine**, with a native SwiftUI app and a browser build via WebAssembly — plus cross-platform conformance tests proving the engine behaves identically everywhere.
-`Swift · WebAssembly · SwiftUI`
-<!-- TODO: link playable browser demo once published -->
-*Browser demo coming soon.*
- 
+I make things like games, apps, and homelab tools, usually because I wanted them to exist and they didn't yet. Most of it leans privacy-first (on-device when I can, no data hoarding), and most of it is Swift, TypeScript, or Python depending on the day.
+
+Heads up: a good chunk of my better work is still private while I get it ready to launch. The stuff below is what I'm comfortable showing. Links go to live repos where they exist, and "coming soon" means it's real, just not public yet.
+
 ---
- 
-## Tech I reach for
- 
-`Swift` · `SwiftUI` · `TypeScript` · `Python` · `Cloudflare Workers / Durable Objects` · `Supabase` · `Docker` · `WebAssembly`
- 
-## A note on what's public
- 
-I keep app source private through launch where it makes sense, and publish polished showcases (screenshots, demos, architecture notes) instead. If a project here doesn't have a link yet, it's on the way.
- 
-<!-- TODO (optional): add socials / website / contact line -->
+
+## What I've been building
+
+**Banked** is a dice game that turned into something bigger than I planned. It does local and online multiplayer, bots, undo/redo, host handoff, the works. Under the hood it's event-sourced: every game is an immutable record you can replay, which made the multiplayer and "wait, undo that" features way less painful. Runs on Cloudflare Durable Objects with an iOS build through Capacitor.
+*Showcase coming soon. Keeping the source private for now.*
+
+**pict.** is a native iOS puzzle game I've poured a lot into. The engine generates puzzles with guaranteed unique solutions, there are a few hundred tests behind it, and it's got the full kit: SwiftData, Supabase auth, cross-device sync, leaderboards, anti-cheat. → [On the App Store](https://apps.apple.com/us/app/pict/id6771848273)
+
+**Screenshot Inbox** came out of a personal problem: I take way too many screenshots and never deal with them. This reads them with on-device OCR and turns the pile into an inbox that suggests what to do, like adding something to your calendar, dropping a pin, setting a reminder, or just deleting it. Everything stays on the device.
+*Showcase coming soon.*
+
+**UniFi Network Weather Map** shows your network traffic as weather. It clicked for me as a way to make "what's happening on my LAN" actually glanceable. Comes with mock data, Docker deploy, a few UniFi adapters, and playback. → [Repo](https://github.com/HouseofTyrell/UniFiLanCast)
+
+**Kometa Preview Studio** is for anyone who runs Plex with Kometa overlays and knows the fear of changing a config and wrecking their library art. This previews the real Kometa render, pixel for pixel, without touching anything live. → [Repo](https://github.com/HouseofTyrell/kometa-preview-studio)
+
+**Idle Hedge Fund** is a finance idle game built on a deterministic Swift engine, running both as a native SwiftUI app and in the browser via WebAssembly. The fun part is the conformance tests that prove the engine behaves identically on both. Browser demo on the way.
+
+---
+
+## Mostly working in
+
+Swift / SwiftUI, TypeScript, Python, Cloudflare Workers & Durable Objects, Supabase, Docker, and the occasional WebAssembly rabbit hole.
+
+If a project up there is missing a link, it's because the public version isn't ready yet. Check back.
+
+<!-- Optional: add a website, socials, or how to reach you here -->
