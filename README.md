@@ -17,6 +17,7 @@ Cross-platform multiplayer dice game with an **event-sourced engine** — immuta
 ### 🧩 pict.
 A native iOS puzzle game built on a **platform-independent engine** with unique-solution generation, hundreds of tests, SwiftData, Supabase auth, cross-device sync, leaderboards, and anti-cheat validation.
 `SwiftUI · SwiftData · Supabase`
+
 (https://apps.apple.com/us/app/pict/id6771848273)
  
 ### 📥 Screenshot Inbox
