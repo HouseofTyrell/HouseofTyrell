@@ -1,33 +1,32 @@
 # Hey, I'm Tyrell
 
-I make things like games, apps, and homelab tools, usually because I wanted them to exist and they didn't yet. Most of it leans privacy-first (on-device when I can, no data hoarding), and most of it is Swift, TypeScript, or Python depending on the day.
+Wealth management by day; I build tax-aware financial tools, privacy-first apps, games, and homelab software after hours.
 
-Heads up: a good chunk of my better work is still private while I get it ready to launch. The stuff below is what I'm comfortable showing. Links go to live repos where they exist, and "coming soon" means it's real, just not public yet.
+I like projects with clear models, local-first defaults, and enough polish that someone besides me can actually use them. Most of my work is in **Swift/SwiftUI**, **TypeScript**, and **Python**, with **Cloudflare Workers & Durable Objects**, **Supabase**, **Docker**, and the occasional WebAssembly rabbit hole.
 
----
+## Open-source projects
 
-## What I've been building
+| Project | What it does |
+| --- | --- |
+| **[Enhanced Direct Indexing Calculator](https://github.com/HouseofTyrell/EnhancedDirectIndexingCalc)** · [Live demo](https://houseoftyrell.github.io/EnhancedDirectIndexingCalc/) | Advisor-focused calculator for long/short tax-loss harvesting, state taxes, and exit and estate scenarios. |
+| **[UniFiLanCast](https://github.com/HouseofTyrell/UniFiLanCast)** | Real-time UniFi network map with live topology, client traffic, VLAN views, alerts, history, mock mode, and Docker deployment. |
+| **[Kometa Preview Studio](https://github.com/HouseofTyrell/kometa-preview-studio)** | Local-first preview and configuration studio for Kometa and Plex overlays without writing to the live library. |
+| **[Ecosystem Simulator](https://github.com/HouseofTyrell/EcosystemSimulator)** | Browser-based artificial-life simulation with evolving creatures, procedural terrain, and emergent behavior. |
+| **[YTTV Auto-Mute](https://github.com/HouseofTyrell/YTTV-CNBC-AutoMute)** | Experimental userscript that detects YouTube TV ad breaks from closed-caption and playback signals. |
 
-**Banked** is a dice game that turned into something bigger than I planned. It does local and online multiplayer, bots, undo/redo, host handoff, the works. Under the hood it's event-sourced: every game is an immutable record you can replay, which made the multiplayer and "wait, undo that" features way less painful. Runs on Cloudflare Durable Objects with an iOS build through Capacitor.
-→ [banked.housetyrell.com](https://banked.housetyrell.com) · source still private for now.
+## Shipped products
 
-**pict.** is a native iOS puzzle game I've poured a lot into. The engine generates puzzles with guaranteed unique solutions, there are a few hundred tests behind it, and it's got the full kit: SwiftData, Supabase auth, cross-device sync, leaderboards, anti-cheat. → [On the App Store](https://apps.apple.com/us/app/pict/id6771848273)
+- **[Banked](https://banked.housetyrell.com)** — an event-sourced dice game with local and online multiplayer, bots, undo/redo, and host handoff. Built on Cloudflare Durable Objects; source is private.
+- **[pict.](https://apps.apple.com/us/app/pict/id6771848273)** — a native iOS puzzle game with uniquely generated puzzles, cross-device sync, leaderboards, and anti-cheat.
+- **[Idle Hedge Fund](https://idlehedgefund.com/)** — a finance idle game whose deterministic Swift engine runs in both SwiftUI and the browser through WebAssembly.
 
-**Screenshot Inbox** came out of a personal problem: I take way too many screenshots and never deal with them. This reads them with on-device OCR and turns the pile into an inbox that suggests what to do, like adding something to your calendar, dropping a pin, setting a reminder, or just deleting it. Everything stays on the device.
-*Showcase coming soon.*
+I'm also building **Screenshot Inbox**, an on-device iOS workflow that uses OCR to turn a screenshot pile into suggested actions while keeping the data local.
 
-**UniFiLanCast** is a real-time visualization dashboard for your UniFi network — live device topology, per-client throughput, VLAN segmentation, top talkers, and alerting, so you can see what's happening on your LAN at a glance. Runs on mock data or real hardware, with a Docker deploy and history playback. → [Repo](https://github.com/HouseofTyrell/UniFiLanCast)
+## What I care about
 
-**Kometa Preview Studio** is for anyone who runs Plex with Kometa overlays and knows the fear of changing a config and wrecking their library art. This previews the real Kometa render, pixel for pixel, without touching anything live. → [Repo](https://github.com/HouseofTyrell/kometa-preview-studio)
+- Privacy-first and local-first product choices
+- Deterministic systems that are easy to test and explain
+- Turning messy financial or operational data into useful interfaces
+- Shipping projects that are practical, playful, or ideally both
 
-**Idle Hedge Fund** is a finance idle game built on a deterministic Swift engine, running both as a native SwiftUI app and in the browser via WebAssembly. The fun part is the conformance tests that prove the engine behaves identically on both. → [idlehedgefund.com](https://idlehedgefund.com/)
-
----
-
-## Mostly working in
-
-Swift / SwiftUI, TypeScript, Python, Cloudflare Workers & Durable Objects, Supabase, Docker, and the occasional WebAssembly rabbit hole.
-
-If a project up there is missing a link, it's because the public version isn't ready yet. Check back.
-
-<!-- Optional: add a website, socials, or how to reach you here -->
+Want to compare notes on tax-aware software, privacy-first apps, or homelab tooling? [Connect with me on LinkedIn](https://www.linkedin.com/in/tyrell-marchant/).
